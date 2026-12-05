@@ -1,0 +1,20 @@
+{
+  "name": "prefect_sqlalchemy",
+  "package": "prefect-sqlalchemy",
+  "version": "1.0.0",
+  "title": "مكتبة prefect_sqlalchemy — مكتبة prefect_sqlalchemy للغة APL للغة APL",
+  "description": "مكتبة prefect_sqlalchemy للغة APL. كلمات عربية للغة APL تلف حزمة prefect_sqlalchemy.",
+  "entry": "prefect_sqlalchemy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prefect-sqlalchemy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prefect_sqlalchemy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prefect_sqlalchemy"
+}
